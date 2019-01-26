@@ -6,6 +6,8 @@ This is useful for many things including generating icons at run-time.
 
 Rotate View Direction, Pan and Zoom Camera for precise placement using the mouse.
 
+[[/images/UnityPreviewGenerator-fb.png|UnityPreviewGenerator]]
+
 MIT License
 
 
