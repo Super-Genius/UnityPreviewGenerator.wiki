@@ -1,4 +1,4 @@
-### Documenation
+### Documentation
 &nbsp;&nbsp;[Installation](/Installation)<br />
 &nbsp;&nbsp;[Editor Window](/EditorWindow)<br />
 &nbsp;&nbsp;[Property Settings](/PropertySettings)<br />
