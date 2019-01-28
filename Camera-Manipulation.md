@@ -9,13 +9,13 @@ First place your mouse cursor over the rendered preview image.
 
 Click and hold the left mouse button and then move your mouse up/down to pitch around the model (rotation around the X-Axis).  Right/left mouse movement will yaw around the model (rotation around the Y-Axis).
 
-<p align="center">
+<p align="left">
 <img src="./images/Mouse-Move-Left-Click.png">
 </p>
 
 **Panning:**  To pan the camera right/left and up/down hold the Ctrl (Control) key on the keyboard and press the left mouse button.  Moving the mouse now pans the camera in the X/Y Screen space.
 
-<p align="center">
+<p align="left">
 <img src="./images/Ctrl-Mouse-Move-Left-Click.png">
 </p>
 
