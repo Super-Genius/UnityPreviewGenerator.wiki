@@ -32,7 +32,7 @@ See the <a href="./Camera-Manipulation">Camera Manipulation page</a> for how to 
 
 ![Render Dimensions Image](./images/EditorWindow_RenderDimensions.png)
 
-**Render Width** is the render texture width size that is rendered in memory. (See 'The Rendendered Texture' for example)
+**Render Width** is the render texture width size that is rendered in memory. (See 'The Rendered Texture' for example)
 
 **Render Height** is the render texture height size that is rendered in memory
 
