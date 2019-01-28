@@ -4,12 +4,10 @@
   * [Editor Window & Preview Component](./Editor-Window-&-Preview-Component)
   * [Property Settings](./Property-Settings)
     * [GameObject Target Setting](./Property-Settings#GameObject)
-    * [Camer Settings](./Property-Settings#CameraSettings)
+    * [Camera Settings](./Property-Settings#CameraSettings)
     * [Render Dimensions](./Property-Settings#RenderDimensions)
     * [Rendered Texture](./Property-Settings#RenderedTexture)
         * [Rotating, Panning and Zooming the camera](./CameraManipulations)
     * [Background Type and Settings](./Property-Settings#BackgroundTypeSettings)
     * [Animation Settings](./Property-Settings#AnimationSettngs)
   * [Sprite Renderer Code Sample Explanation](./SpriteCode)
-
-
