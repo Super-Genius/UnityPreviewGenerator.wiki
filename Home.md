@@ -1,5 +1,3 @@
-
-![Stellar Giant Logo](./images/stellar-giant-logo.png)
 ### Welcome to the UnityPreviewGenerator Documentation!
 
 A Generator for thumbnails/previews/icons/sprites from 3D models in Unity. It has a Custom Editor for generating the texture and an in-game component that allows you to create the sprites from a RenderTexture.
