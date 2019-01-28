@@ -1,4 +1,3 @@
-## Property Settings
 ### GameObject Target Settings<a name="GameObject"></a>
 
 ![GameObject Target Settings Image](./images/EditorWindow_GameObject.png)
