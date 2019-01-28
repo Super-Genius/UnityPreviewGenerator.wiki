@@ -7,7 +7,7 @@
     * [Camera Settings](./Property-Settings#CameraSettings)
     * [Render Dimensions](./Property-Settings#RenderDimensions)
     * [Rendered Texture](./Property-Settings#RenderedTexture)
-        * [Rotating, Panning and Zooming the camera](./CameraManipulations)
+        * [Rotating, Panning and Zooming the camera](./Camera-Manipulations)
     * [Background Type and Settings](./Property-Settings#BackgroundTypeSettings)
     * [Animation Settings](./Property-Settings#AnimationSettings)
   * [Sprite Renderer Code Sample Explanation](./Sprite-Renderer-Code-Sample-Explanation)
