@@ -8,9 +8,9 @@ The settings in both the Editor Window and the Preview Component are exactly the
 
 ![Editor Window Image](./images/EditorWindow.png)
 
-### Preview Component<a name="PreviewComponent"></a>
+### Preview Component<a name="PreviewComponent">
 
-The Preview Generator Component is a script (PreviewGeneratorComponent.cs) that uses the same code base as th Editor Window to store information in a prefab or GameObject in the scene.
+The Preview Generator Component</a> is a script (PreviewGeneratorComponent.cs) that uses the same code base as th Editor Window to store information in a prefab or GameObject in the scene.
 
 This data is serialized into the GameObject or Prefab and you can attach the component to any GameObject, i.e. Sprite Object, 3D Model Object, Prefab, etc.
 
