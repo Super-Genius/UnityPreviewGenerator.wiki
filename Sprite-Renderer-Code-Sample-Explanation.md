@@ -1,4 +1,4 @@
-### SpriteCode Details
+### SpriteRenderTexture.cs Details
 
 This class is setup to enable runtime sprite generation from 3D Model.  The class script is added to a GameObject and is the link between the runtime generator and the Sprite Renderer class
 
