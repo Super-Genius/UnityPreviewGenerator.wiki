@@ -18,7 +18,7 @@ There is also another sample Camera prefab that contains an attached PostProcess
 
 #### Camera Manipulation via Keyboard input
 
-See the <a href="./CameraManipultation">Camera Manipulation page</a> for how to move the camera with the mouse.
+See the <a href="./CameraManipulation">Camera Manipulation page</a> for how to move the camera with the mouse.
 
 **View Direction** allows you to set the camera viewing angle with the keyboard.  The object in the texture does not actually rotate, the camera rotates around the object using and ArcBall implementation.  
 
@@ -41,7 +41,7 @@ See the <a href="./CameraManipultation">Camera Manipulation page</a> for how to 
 
 This is a sample of a texture that has been rendered with a background.  The ghost monster is a 3D model I commissioned for one of my games.
 
-The <a href="./CameraManipultation">Camera Manipulation</a> page documents how to use the mouse to manipulating the Camera Preview Settings
+The <a href="./CameraManipulation">Camera Manipulation</a> page documents how to use the mouse to manipulating the Camera Preview Settings
 
 ### Background Type and Settings<a name="BackgroundTypeSettings"></a>
 ![Background Type and Settings Image](./images/EditorWindow_BackgroundType.png)
