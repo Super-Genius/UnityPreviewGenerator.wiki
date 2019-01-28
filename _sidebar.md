@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Installation](./Installation)
-  * [EditorWindow](./EditorWindow)
+  * [Editor Window & Preview Component](./EditorWindow)
   * [PropertySettings](./PropertySettings)
     * [GameObject Target Setting](./PropertySettings#GameObject)
     * [Camer Settings](./PropertySettings#CameraSettings)
