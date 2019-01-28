@@ -1,1 +1,1 @@
-![Stellar Giant Logo](./images/stellar-giant-logo-small.png)  Copyright &copy; 2019 Stellar Giant, Inc.
+![Stellar Giant Logo](./images/stellar-giant-logo-small.png)&nbsp;&nbsp;Copyright &copy; 2019 Stellar Giant, Inc.
