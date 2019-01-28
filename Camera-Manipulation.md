@@ -8,9 +8,9 @@ First place your mouse cursor over the rendered preview image.
 **Rotation:** To rotate the camera around the object in an ArcBall implementation. 
 
 Click and hold the left mouse button and then move your mouse up/down to pitch around the model (rotation around the X-Axis).  Right/left mouse movement will yaw around the model (rotation around the Y-Axis).
-
-![Mouse Move Left Click Image](./images/Mouse-Move-Left-Click.png)
-
+<p align="center">
+<img src="./images/Mouse-Move-Left-Click.png">
+</p>
 
 **Panning:**  To pan the camera right/left and up/down hold the Ctrl (Control) key on the keyboard and press the left mouse button.  Moving the mouse now pans the camera in the X/Y Screen space.
 
