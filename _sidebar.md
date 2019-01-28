@@ -10,4 +10,4 @@
         * [Rotating, Panning and Zooming the camera](./CameraManipulations)
     * [Background Type and Settings](./Property-Settings#BackgroundTypeSettings)
     * [Animation Settings](./Property-Settings#AnimationSettings)
-  * [Sprite Renderer Code Sample Explanation](./SpriteCode)
+  * [Sprite Renderer Code Sample Explanation](./Sprite-Renderer-Code-Sample-Explanation)
