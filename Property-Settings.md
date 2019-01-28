@@ -58,15 +58,6 @@ This section allows you to set the type of background you want to render.  The o
 
 **Use Background Alpha** is enabled when a texture is selected.  This allows the alpha of the texture to be alpha blended into the background (ex: transparent textures)
 
-
-
-
-
-
-
-
-
-
 ### Animations Settings<a name="AnimationSettings"></a>
 ![Animation Settings](./images/EditorWindow_AnimationSettings.png)
 
