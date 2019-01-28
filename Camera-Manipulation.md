@@ -9,7 +9,7 @@ First place your mouse cursor over the rendered preview image.
 
 Click and hold the left mouse button and then move your mouse up/down to pitch around the model (rotation around the X-Axis).  Right/left mouse movement will yaw around the model (rotation around the Y-Axis).
 
-<p align="left">
+<p align="center">
 <img src="./images/Mouse-Move-Left-Click.png">
 </p>
 
@@ -21,6 +21,6 @@ Click and hold the left mouse button and then move your mouse up/down to pitch a
 
 **Zooming:**  This is a little trickier but was used in case there is no mouse-wheel on the mouse.  To Zoom, simply hold the Shift key on the keyboard and press the left mouse button.  Moving up and down will zoom the camer into the image. 
 
-<p align="center">
+<p align="left">
 <img src="./images/Shift-Mouse-Move-Up-Down-Left-Click.png">
 </p>
