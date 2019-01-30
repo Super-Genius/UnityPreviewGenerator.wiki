@@ -45,7 +45,8 @@ Next is calls the SetSprite function that grabs the Rendered Texture and creates
         if (_previewGeneratorComponent != null)
         {
             // only gets new renderTexture if object changes or texture changes
-            SetSprite(_curGameObject != _previewGeneratorComponent.PreviewGenerator.GameObjectToRender);
+            SetSprite(_curGameObject != 
+                _previewGeneratorComponent.PreviewGenerator.GameObjectToRender);
         }
     }
 ```
@@ -63,7 +64,8 @@ The update function simple checks if the _curGameObject has changed and Sets the
                 {
                     _curTexture = spriteTexture;
                     Sprite sprite = Sprite.Create(spriteTexture,
-                        new Rect(0.0f, 0.0f, spriteTexture.width, spriteTexture.height), new Vector2(.5f, .5f), 100.0f);
+                        new Rect(0.0f, 0.0f, spriteTexture.width, spriteTexture.height), 
+                        new Vector2(.5f, .5f), 100.0f);
                     _spriteRenderer.sprite = sprite;
                 }
             }
