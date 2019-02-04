@@ -8,4 +8,8 @@ Rotate View Direction, Pan and Zoom Camera for precise placement using the mouse
 
 ![UnityPreviewGenerator](./images/UnityPreviewGenerator-fb.png)
 
+Available on the Unity Asset Store:
+
+https://assetstore.unity.com/packages/tools/utilities/preview-generator-138077
+
 MIT License - (https://github.com/klhurley/UnityPreviewGenerator/blob/master/LICENSE)
